@@ -1,0 +1,18 @@
+# build output
+*.rbxl
+*.rbxlx
+*.rbxm
+*.rbxmx
+!/examples/**
+
+# studio lock files
+*.lock
+
+# os
+.DS_Store
+Thumbs.db
+
+# editor
+.vscode/
+.idea/
+sourcemap.json
