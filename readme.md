@@ -91,10 +91,6 @@ src/
 
 ## caveats
 
-- needs a recent studio: uses `const`, read-only table types, `--!native`, parallel luau and
-  `EditableImage`
-- `EditableImage` has its own requirements and memory limits in published games; check roblox's docs
-  before shipping
 - all client cpu. cost depends mostly on `face_size`, `worker_count`, `worker_budget_ms` and
   `primary_steps`. low-end and mobile aren't tuned
 - the sky is a far-field cache, not geometry: you can't fly into clouds and they don't shadow the world
